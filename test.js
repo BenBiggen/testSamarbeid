@@ -34,7 +34,7 @@ function sqrt(number) {
 console.log(sqrt(4));
 
 // 10. Write a function that takes in a string and returns the last three letters. Then run the function and print the result.
-console.log("Løyst oppgåve 10, skikkeleg denne gongen.");
+console.log("you just lost the game :)");
 
 // 11. Write a function that takes in an array of numbers and returns the first item in the array. Then run the function and print the result.
 
