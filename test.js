@@ -39,3 +39,4 @@ console.log("Løyst oppgåve 13.");
 // 14. Write a function that takes in an array of numbers and returns the sum of all the numbers. Then run the function and print the result.
 
 // 15. Write a function that takes in an array of numbers and returns the numbers multiplied by two. Then run the function and print the result.
+// HAUSKNAUS ER RÅ!
